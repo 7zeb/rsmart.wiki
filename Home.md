@@ -1,1 +1,1 @@
-Welcome to the rsmart wiki!
+start on the 0. Home one.
